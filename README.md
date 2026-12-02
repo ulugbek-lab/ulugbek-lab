@@ -1,14 +1,33 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:155E9B,100:06B6D4&height=185&section=header&text=Full-Stack%20Developer%20%7C%20Applied%20AI&fontSize=34&fontColor=ffffff&fontAlignY=36&desc=Software%20engineering%20%26%20practical%20AI%20systems&descSize=16&descAlignY=58" alt="Full-Stack Developer and Applied AI Engineer" />
-
 # Ulugbek Toshtemirov (Chris)
 
-Full-Stack Developer · Applied AI Engineer · South Korea
+### Full-Stack Developer · Applied AI Engineer
 
-[Portfolio](https://chris-portfolio-iota.vercel.app/en) · [한국어 포트폴리오](https://chris-portfolio-iota.vercel.app/ko) · [LinkedIn](https://www.linkedin.com/in/toshtemirov/) · [Resume (한국어)](https://chris-portfolio-iota.vercel.app/documents/resume-ko.pdf)
+Building full-stack products and practical AI systems  
+React · Next.js · Backend APIs · Computer Vision · LLMs · RAG
+
+<p>
+  <a href="https://chris-portfolio-iota.vercel.app/en">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://chris-portfolio-iota.vercel.app/ko">
+    <img src="https://img.shields.io/badge/한국어_포트폴리오-Visit-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Korean Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/toshtemirov/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://chris-portfolio-iota.vercel.app/documents/resume-ko.pdf">
+    <img src="https://img.shields.io/badge/Resume-Korean-111827?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
+  </a>
+</p>
+
+<img src="https://img.shields.io/badge/Location-South%20Korea-0f766e?style=flat-square" alt="Location" />
+<img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20Applied%20AI-1d4ed8?style=flat-square" alt="Focus" />
+<img src="https://img.shields.io/badge/Degree-Dong--A%20University-7c3aed?style=flat-square" alt="Degree" />
 
 </div>
+
 
 ## About
 
